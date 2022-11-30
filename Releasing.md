@@ -8,8 +8,8 @@
 
 Assuming you want to release the `1.0.0` version:
 
-1. Set the version in `Cargo.toml`
-2. `github_changelog_generator --token YOUR_TOKEN_HERE -u CosmWasm -p cw-utils --base CHANGELOG.md --future-release v1.0.0`
+1. `github_changelog_generator --token YOUR_TOKEN_HERE -u CosmWasm -p cw-utils --base CHANGELOG.md --future-release v1.0.0`
+2. Set the version in `Cargo.toml`
 3. Commit the changes.
 4. `cargo publish`
 4. `git tag v1.0.0`
